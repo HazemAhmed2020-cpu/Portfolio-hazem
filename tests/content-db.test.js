@@ -13,20 +13,20 @@ test('DB Browser content has public tables only and round-trips the portfolio',(
  const safe=createPublicContentDb(file,input);const read=readPublicContentDb(file);
  assert.deepEqual(read,safe);assert.deepEqual(read,publicContent(input));
  assert(!read.projects.some(p=>p.id==='private-draft-test'));
- assert.equal(read.projects.find(p=>p.id==='confit-ecommerce').repo,'');
+ assert.equal(read.projects.find(p=>p.id==='confit-ecommerce').repo,'https://github.com/HazemAhmed2020-cpu/confit');
  const db=new Database(file,{readonly:true});
  assert.equal(db.pragma('application_id',{simple:true}),PUBLIC_DB_APPLICATION_ID);
  const tables=db.prepare("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'").all().map(r=>r.name).sort();
  assert.deepEqual(tables,Object.keys(PUBLIC_TABLE_COLUMNS).sort());
- assert.equal(db.prepare('SELECT repository_url FROM projects WHERE id=?').get('confit-ecommerce').repository_url,'');
- assert.equal(db.prepare('SELECT COUNT(*) AS n FROM projects').get().n,6);db.close();
+ assert.equal(db.prepare('SELECT repository_url FROM projects WHERE id=?').get('confit-ecommerce').repository_url,'https://github.com/HazemAhmed2020-cpu/confit');
+ assert.equal(db.prepare('SELECT COUNT(*) AS n FROM projects').get().n,7);db.close();
 }));
 
 test('Offline SQLite edits are reflected on the next static build',()=>fixture(file=>{
  createPublicContentDb(file,seed);const db=new Database(file);
  db.prepare('UPDATE profile SET phone=?,intro=? WHERE id=1').run('+1 (202) 555-0147','An edited public introduction.');
  db.prepare('UPDATE projects SET published=0 WHERE id=?').run('zoomtech');db.close();
- const content=readPublicContentDb(file);assert.equal(content.profile.intro,'An edited public introduction.');assert.equal(content.profile.phone,'+1 (202) 555-0147');assert.equal(content.projects.length,5);
+ const content=readPublicContentDb(file);assert.equal(content.profile.intro,'An edited public introduction.');assert.equal(content.profile.phone,'+1 (202) 555-0147');assert.equal(content.projects.length,6);
  assert.throws(()=>createPublicContentDb(file,seed),/not overwritten/);
 }));
 

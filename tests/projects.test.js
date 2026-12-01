@@ -31,7 +31,7 @@ test('Old backups, original portrait, credentials and isolated ZoomTech preview 
  assert.equal(content.profile.photo,'/images/hazem-portrait.webp');
  assert.equal(content.certificates.find(c=>c.id==='nti-fullstack').title,'Web Development using MEAN Stack');
  assert(content.profile.intro.includes('learning AI'));
- assert.equal(content.projects.filter(p=>p.published).length,6);
+ assert.equal(content.projects.filter(p=>p.published).length,7);
  for(const project of content.projects.filter(p=>p.published)){
   assert(project.details,`${project.id} must retain a readable case study`);
   if(project.id!=='confit-ecommerce')assert(sourceHref(project)||demoHref(project),`${project.id} has no public destination`);
@@ -60,8 +60,10 @@ test('Madar now documents the actual signed-in student view without publishing r
 });
 
 
-test('CONFIT source visibility is hidden publicly while the saved repository is retained',()=>{
- assert.equal(find('confit-ecommerce').showSource,false);
+test('CONFIT now links to my public fork while the team repository stays credited',()=>{
+ assert.equal(find('confit-ecommerce').showSource,true);
+ assert.equal(find('confit-ecommerce').repo,'https://github.com/HazemAhmed2020-cpu/confit');
+ assert(find('confit-ecommerce').sourceNote.includes('OmarAhmed-123/CONFIT_A'),'The team repository must stay credited.');
  const confit={...find('confit-ecommerce'),repo:'https://github.com/example/project-source',showSource:false};
  assert.equal(sourceHref(confit),'');
  assert.equal(publicProject(confit).repo,'');

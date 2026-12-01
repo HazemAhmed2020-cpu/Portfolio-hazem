@@ -3,7 +3,7 @@
     "name": "Hazem Ahmed",
     "fullName": "Hazem Ahmed Ismaeil Seif El-Din",
     "role": "Full-Stack Developer",
-    "location": "Qalyubia, Egypt",
+    "location": "Cairo, Egypt",
     "email": "hazemsaifallden2040@gmail.com",
     "phone": "+201226460621",
     "github": "https://github.com/HazemAhmed2020-cpu",
@@ -11,36 +11,40 @@
     "resume": "/resume/Hazem_Ahmed_CV.pdf",
     "photo": "/images/hazem-portrait.webp",
     "available": true,
-    "availability": "Open to full-stack opportunities",
+    "availability": "Open to full-stack roles in Egypt or remote",
     "heroHeading": "Thoughtful code.",
     "heroSubheading": "Real-world",
     "heroAccent": "impact.",
-    "intro": "I'm Hazem, a full-stack developer building practical, people-focused applications. I'm currently learning AI and applying what I learn to the projects I'm building.",
-    "about": "I build web applications that help people learn, collaborate, and get things done. From educational platforms to tools for my college community, I care about making software useful and approachable.",
+    "intro": "I'm Hazem, a full-stack developer building practical, people-focused applications. I've shipped a task-management platform now used by 40 people, and built the timetable-driven navigation of a 3D campus guide used by 400 students. I'm also learning AI and applying what I learn to the projects I build.",
+    "about": "I build web applications that help people learn, collaborate, and get things done — from an online learning platform and a college task-management system to a 3D campus navigation tool and a team e-commerce application. I work across the stack: React and TypeScript on the client, Node.js/Express and Python/FastAPI on the server, PostgreSQL underneath, Docker and Vercel for delivery.",
     "aboutMore": "I'm a Computer Science graduate from the University of the People and a current CS student at East Port Said National University. I've completed Web Development using MEAN Stack training. Alongside full-stack development, I'm actively learning AI and integrating what I learn into my current applications—building practical features while keeping pace with evolving technology.",
     "frontend": [
       "React",
       "TypeScript",
       "JavaScript",
-      "HTML & CSS",
+      "HTML5 & CSS3",
+      "Tailwind CSS",
       "Vite",
-      "Angular (MEAN training)"
+      "Three.js",
+      "WebGL"
     ],
     "backend": [
       "Node.js",
       "Express",
-      "PostgreSQL",
-      "MongoDB",
-      "Python"
+      "Python",
+      "FastAPI",
+      "PostgreSQL (Neon)",
+      "MongoDB"
     ],
     "tools": [
       "Docker",
       "Git & GitHub",
+      "Vercel",
       "SQL",
-      "C++",
-      "Java",
-      "UI/UX design",
-      "AI fundamentals (learning)"
+      "n8n automation",
+      "Shell scripting",
+      "Angular (MEAN stack)",
+      "UI/UX design"
     ],
     "education": [
       {
@@ -57,9 +61,9 @@
       }
     ],
     "achievements": [
-      "Rise Challenge finalist · 2023",
+      "University of the People Computer Science Scholarship · 2022–2026",
       "DECI scholarship recipient · 2023",
-      "Egyptian Beaver Competition · 370/400"
+      "Rise Challenge finalist · 2023"
     ]
   },
   "projects": [
@@ -68,9 +72,9 @@
       "title": "CONFIT. Commerce with character.",
       "shortTitle": "CONFIT E-commerce Platform",
       "category": "E-commerce",
-      "description": "A full-stack fashion e-commerce application connecting product discovery, shopping carts, checkout, and brand management.",
-      "details": "CONFIT is a fashion e-commerce application with a React and TypeScript frontend and a Python/FastAPI backend. Its repository includes product browsing and detail screens, cart state, checkout validation, order-related services, and brand/admin areas. My résumé lists my frontend contribution to CONFIT; the project stack shown here describes the wider application. Styling and virtual-try-on modules are also present in the repository, but their live operation was not tested for this portfolio.",
-      "role": "Frontend contribution",
+      "description": "A team fashion e-commerce application covering product discovery, cart, checkout and order tracking. I built 20 of its 34 screens and contributed to the FastAPI backend.",
+      "details": "CONFIT is a fashion e-commerce application with a React and TypeScript frontend and a Python/FastAPI backend over a 12-model PostgreSQL schema. I built 20 of the application's 34 screens — product discovery, AI stylist, virtual try-on, wardrobe, cart, checkout and order tracking among them — and handed the work into the team's shared codebase, where it was merged. I also contributed to server-side endpoints in FastAPI. The repository shown here is a fork of the team project kept on my account; the original history belongs to the team.",
+      "role": "Frontend & backend contribution",
       "year": "2026",
       "stack": [
         "React",
@@ -81,14 +85,13 @@
         "Tailwind CSS"
       ],
       "highlights": [
-        "A structured product catalog and product-detail experience.",
-        "Shopping cart state and a checkout flow with frontend validation.",
-        "Python/FastAPI services and a React/TypeScript frontend.",
-        "Brand and administrative areas are included in the public source.",
-        "Payment integrations are documented in demo mode; live payment processing is not claimed."
+        "Built 20 of the application's 34 screens in React, TypeScript and Tailwind CSS.",
+        "Screens covered product discovery, AI stylist, virtual try-on, wardrobe, cart, checkout and order tracking.",
+        "Contributed to Python/FastAPI endpoints over a 12-model PostgreSQL schema.",
+        "Work was handed to the team lead and merged into the shared codebase — the fork here keeps it findable."
       ],
-      "repo": "",
-      "showSource": false,
+      "repo": "https://github.com/HazemAhmed2020-cpu/confit",
+      "showSource": true,
       "demo": "https://confit-a.vercel.app/",
       "image": "/images/confit-commerce-repo.jpg",
       "demoMode": "paused",
@@ -96,7 +99,7 @@
       "imageCaption": "",
       "artwork": "commerce",
       "sourceType": "github",
-      "sourceNote": "Public source reviewed in OmarAhmed-123/CONFIT_A. This is distinct from the earlier static CONFIT UI/UX prototype. The repository’s Vercel homepage displayed “Deployment Paused” when checked on 28 October 2026, so it is not offered as a working demo. The cover is cropped from the repository’s published 17 October UI-audit capture. No live purchase or authenticated AI workflow was tested.",
+      "sourceNote": "Public source: HazemAhmed2020-cpu/confit — a fork of the team repository (OmarAhmed-123/CONFIT_A), with a CONTRIBUTIONS.md describing exactly what I built. The team's Vercel deployment displayed “Deployment Paused” when checked on 28 October 2026, so it is not offered as a working demo. The cover is cropped from the repository's published 17 October UI-audit capture.",
       "featured": true,
       "published": true
     },
@@ -140,24 +143,27 @@
       "title": "CTPM. A more connected community.",
       "shortTitle": "CTPM — EPNU Community Management",
       "category": "Full-stack",
-      "description": "A supervisor-facing platform for managing community tasks and performance, built around the needs of my college community.",
-      "details": "CTPM brings community task and performance management into a dedicated application for supervisors. Developed as part of my technical volunteering for my college community, the project supports a more organized approach to task coordination and communication. Its public deployment identifies itself as CTPM and opens the supervisor sign-in screen.",
-      "role": "Developer · Technical volunteer",
+      "description": "A platform for running a college community: supervisors assign, track and evaluate tasks and member performance. Built end to end and now used by 40 people.",
+      "details": "CTPM is a React and TypeScript front end over a Node.js/Express API and a Neon PostgreSQL database, containerised with Docker. Supervisors create and assign community tasks, track progress and record performance evaluations; WhatsApp messages are dispatched automatically through n8n webhooks and a QR-paired session gateway, so assignments and follow-ups reach members without manual sending. The public repository contains the frontend, the WhatsApp gateway service, the SQL schema and the n8n workflow definitions.",
+      "role": "Sole developer · Technical volunteer",
       "year": "",
       "stack": [
+        "React",
         "TypeScript",
-        "JavaScript",
-        "PostgreSQL",
+        "Node.js",
+        "Express",
+        "PostgreSQL (Neon)",
         "Docker",
-        "Shell"
+        "n8n",
+        "Vercel"
       ],
       "highlights": [
-        "Community task and performance management.",
-        "Supervisor-only entry to the management interface.",
-        "Built around practical college-community coordination needs.",
-        "Task coordination and communication workflows described in my résumé."
+        "Built and shipped the platform end to end — React/TypeScript UI, Express API, PostgreSQL data model and Docker deployment.",
+        "Automated WhatsApp messaging through n8n webhooks and a QR-paired session gateway.",
+        "Now used by 40 people in the college community it was built for.",
+        "Public repository includes the database schema, gateway tests and n8n workflow exports."
       ],
-      "repo": "",
+      "repo": "https://github.com/HazemAhmed2020-cpu/Performance-Management-System",
       "showSource": true,
       "demo": "https://epnu-management.vercel.app/",
       "image": "/images/ctpm-live.jpg",
@@ -166,8 +172,42 @@
       "imageCaption": "",
       "artwork": "platform",
       "sourceType": "personal",
-      "sourceNote": "The supplied EPNU deployment identifies itself as CTPM and redirects to its supervisor sign-in page. The cover is an actual public-page capture. Technology and background information come from my résumé; no authenticated dashboard actions were performed.",
+      "sourceNote": "Public source: HazemAhmed2020-cpu/Performance-Management-System. The live site requires sign-in, so the public link points to the sign-in screen rather than a demo walkthrough.",
       "featured": false,
+      "published": true
+    },
+    {
+      "id": "epnu-3d-guide",
+      "title": "EPNU Campus 3D Guide. Find the right floor.",
+      "shortTitle": "EPNU Campus 3D Guide",
+      "category": "Interactive",
+      "description": "A Three.js and WebGL 3D viewer of the East Port Said National University campus with timetable-driven walking directions and an Arabic voice-guided tour. Live, and used by 400 students.",
+      "details": "The campus guide reconstructs the university in 3D and turns a student's lecture schedule into walking directions to the right building and floor. I built the navigation layer: timetable parsing, schedule-to-route logic and the multi-floor routing that walks a student from where they are to the room on their timetable. I also implemented the Arabic voice-guided tour using pre-rendered neural text-to-speech (ar-EG), rebuilt the 3D interiors of the engineering buildings, and added the midterm room-sheet and seat-lookup pages used by teaching assistants. The viewer runs on Three.js/WebGL and is deployed on Vercel.",
+      "role": "Navigation & voice developer · Technical volunteer",
+      "year": "2026",
+      "stack": [
+        "Three.js",
+        "WebGL",
+        "JavaScript",
+        "Arabic TTS"
+      ],
+      "highlights": [
+        "Built the timetable-driven navigation: schedule-to-route logic with multi-floor walking directions.",
+        "Implemented an Arabic voice-guided tour with pre-rendered neural TTS (ar-EG).",
+        "Rebuilt the 3D interiors of the engineering buildings.",
+        "Live and in active use by 400 students at East Port Said National University."
+      ],
+      "repo": "https://github.com/HazemAhmed2020-cpu/epnu-3d",
+      "showSource": true,
+      "demo": "https://epu-3d-map.vercel.app/",
+      "image": "/images/campus-map-live.webp",
+      "demoMode": "live",
+      "imageKind": "capture",
+      "imageCaption": "",
+      "artwork": "campus",
+      "sourceType": "github",
+      "sourceNote": "Public source: HazemAhmed2020-cpu/epnu-3d — the majority of commits on the default branch are mine. The cover is an actual screenshot of the live viewer with the timetable panel open.",
+      "featured": true,
       "published": true
     },
     {
@@ -177,9 +217,12 @@
       "category": "Web app",
       "description": "A legal-services platform demo with lawyer discovery, professional profiles, and a community for clients, legal professionals, students, and law firms.",
       "details": "SympleLegal presents a more approachable starting point for finding legal support and building a professional presence. The public demo includes legal-specialty browsing, sample lawyer profiles, role-specific entry points for clients, lawyers, students and firms, and a community forum. The deployment clearly labels its content as demonstration data rather than a live professional directory.",
-      "role": "Web application development",
+      "role": "Independent developer",
       "year": "2026",
-      "stack": [],
+      "stack": [
+        "React",
+        "TypeScript"
+      ],
       "highlights": [
         "Lawyer discovery organized around legal specialties.",
         "Distinct entry points for clients, lawyers, students/graduates, and law firms.",
@@ -195,7 +238,7 @@
       "imageCaption": "",
       "artwork": "legal",
       "sourceType": "personal",
-      "sourceNote": "The cover and description are based on the supplied public demo. Lawyer entries and verification markers are explicitly labeled as demonstration data on the site. No private communications, verification process, or security guarantees were independently tested. Source code and a confirmed technology stack have not been supplied.",
+      "sourceNote": "The cover and description are based on the supplied public demo. Lawyer entries and verification markers are explicitly labeled as demonstration data on the site. No private communications, verification process, or security guarantees were independently tested. Source code has not been supplied; the listed stack was verified in the delivered client assets.",
       "featured": false,
       "published": true
     },
@@ -208,7 +251,10 @@
       "details": "I built Hazematic to bring together two practical automation workflows: creating and publishing Facebook posts, and searching LinkedIn for job opportunities. The aim is to reduce repetitive manual work around content publishing and job discovery. The supplied application opens a branded sign-in page; its automation workspace requires an account.",
       "role": "Automation development",
       "year": "2026",
-      "stack": [],
+      "stack": [
+        "n8n",
+        "Vercel"
+      ],
       "highlights": [
         "Post-generation workflow.",
         "Automated publishing to Facebook.",
@@ -242,7 +288,7 @@
         "TypeScript",
         "Tailwind CSS",
         "Pyodide",
-        "Motion"
+        "Framer Motion"
       ],
       "highlights": [
         "Component-based React and TypeScript interface with Arabic, right-to-left learning content.",
@@ -303,12 +349,12 @@
     },
     {
       "id": "iti-python",
-      "title": "Python · Level 1",
+      "title": "Python",
       "issuer": "Information Technology Institute",
       "shortIssuer": "ITI",
       "year": "2026",
       "type": "Python Certification",
-      "description": "Python Level 1 certification, listed in my résumé.",
+      "description": "Python programming certification from ITI, 2026.",
       "file": "",
       "url": "",
       "published": true
